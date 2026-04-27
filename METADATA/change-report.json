@@ -1,0 +1,63 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "libpciaccess",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "0.18.1-1",
+        "old": "0.18.1-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "libpciaccess",
+        "old": "libpciaccess"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "0.18.1",
+        "old": "0.18.1"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 1,
+      "old_total": 1,
+      "removed": [],
+      "unchanged": [
+        "libpciaccess-0.18.1.tar.xz"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "844181502c7eafb91967ada60c67e253daa5b3716ea0a415d958a2d6f54d65dd",
+      "exists_in_core": true,
+      "new_sha256": "844181502c7eafb91967ada60c67e253daa5b3716ea0a415d958a2d6f54d65dd",
+      "old_lock_sha256": "844181502c7eafb91967ada60c67e253daa5b3716ea0a415d958a2d6f54d65dd"
+    },
+    "spec_file": "libpciaccess.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "libpciaccess",
+  "run_id": "20260427T175349Z"
+}

@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "libpciaccess-0.18.1.tar.xz",
+      "gost12": "3a937d88eaf97563eaeafba743594e935a6cf1e52ac65c3590c15262b9ecea4c",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "libpciaccess-0.18.1.tar.xz",
+      "remote_url": "https://www.x.org//archive/individual/lib/libpciaccess-0.18.1.tar.xz",
+      "sha256": "4af43444b38adb5545d0ed1c2ce46d9608cc47b31c2387fc5181656765a6fa76",
+      "size": 64452,
+      "token": "https://www.x.org//archive/individual/lib/libpciaccess-0.18.1.tar.xz",
+      "wanted": "libpciaccess-0.18.1.tar.xz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "libpciaccess",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "0.18.1-1",
+    "name": "libpciaccess",
+    "release": "1",
+    "version": "0.18.1"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "libpciaccess.spec",
+    "gost12": "a4a3ba10430a613256e5220ef340e31e707b6b2a5a6eca8f372279442f8a636a",
+    "preprocessed_sha256": "8ae632a27cb8600966f8cef4f72e6f4349327b1a9352c4d3b025ade20fb1606e",
+    "sha256": "844181502c7eafb91967ada60c67e253daa5b3716ea0a415d958a2d6f54d65dd"
+  }
+}

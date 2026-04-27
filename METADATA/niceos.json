@@ -1,0 +1,106 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:libpciaccess:libpciaccess:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "autoconf",
+      "automake",
+      "gcc",
+      "libtool",
+      "make",
+      "meson",
+      "pkgconfig",
+      "xorg-x11-util-macros"
+    ],
+    "Requires": [
+      "hwdata",
+      "libpciaccess = 0.18.1-1",
+      "pkgconfig"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/libpciaccess@0.18.1-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "8169884888b5841db9b3c0c9bcdb01e098686ffa7388dc26d54481e514ed966f",
+  "metadata_format": 2,
+  "package_dir": "libpciaccess",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/libpciaccess.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "libpciaccess-0.18.1.tar.xz",
+        "gost12": "3a937d88eaf97563eaeafba743594e935a6cf1e52ac65c3590c15262b9ecea4c",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "libpciaccess-0.18.1.tar.xz",
+        "remote_url": "https://www.x.org//archive/individual/lib/libpciaccess-0.18.1.tar.xz",
+        "sha256": "4af43444b38adb5545d0ed1c2ce46d9608cc47b31c2387fc5181656765a6fa76",
+        "size": 64452,
+        "token": "https://www.x.org//archive/individual/lib/libpciaccess-0.18.1.tar.xz",
+        "wanted": "libpciaccess-0.18.1.tar.xz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "0.18.1-1",
+    "gost12": "a4a3ba10430a613256e5220ef340e31e707b6b2a5a6eca8f372279442f8a636a",
+    "license": "HPND AND MIT",
+    "name_tag": "libpciaccess",
+    "preprocessed_sha256": "8ae632a27cb8600966f8cef4f72e6f4349327b1a9352c4d3b025ade20fb1606e",
+    "release": "1",
+    "sha256": "844181502c7eafb91967ada60c67e253daa5b3716ea0a415d958a2d6f54d65dd",
+    "summary": "Library for accessing PCI hardware",
+    "url": "https://www.x.org/",
+    "version": "0.18.1"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "www.x.org"
+    ]
+  }
+}

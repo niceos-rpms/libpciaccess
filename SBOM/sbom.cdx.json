@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.x.org/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "HPND AND MIT"
+          }
+        }
+      ],
+      "name": "libpciaccess",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libpciaccess"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.18.1-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "844181502c7eafb91967ada60c67e253daa5b3716ea0a415d958a2d6f54d65dd"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "8169884888b5841db9b3c0c9bcdb01e098686ffa7388dc26d54481e514ed966f"
+        }
+      ],
+      "purl": "pkg:rpm/libpciaccess@0.18.1-1",
+      "type": "library",
+      "version": "0.18.1-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "4af43444b38adb5545d0ed1c2ce46d9608cc47b31c2387fc5181656765a6fa76"
+        }
+      ],
+      "name": "libpciaccess-0.18.1.tar.xz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://www.x.org//archive/individual/lib/libpciaccess-0.18.1.tar.xz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "libpciaccess-0.18.1.tar.xz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.x.org/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "HPND AND MIT"
+          }
+        }
+      ],
+      "name": "libpciaccess",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libpciaccess"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.18.1-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "844181502c7eafb91967ada60c67e253daa5b3716ea0a415d958a2d6f54d65dd"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "8169884888b5841db9b3c0c9bcdb01e098686ffa7388dc26d54481e514ed966f"
+        }
+      ],
+      "purl": "pkg:rpm/libpciaccess@0.18.1-1",
+      "type": "library",
+      "version": "0.18.1-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
